@@ -1,0 +1,205 @@
+[
+  {
+    "day": "01",
+    "repo": "Nigeria-Inflation-Cost-Of-Living-Pulse",
+    "url": "https://github.com/Blueeloop/Nigeria-Inflation-Cost-Of-Living-Pulse",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "02",
+    "repo": "Nigeria-vs-Peers-25-Years-of-Growth",
+    "url": "https://github.com/Blueeloop/Nigeria-vs-Peers-25-Years-of-Growth",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "03",
+    "repo": "Nigerian-Banking-Sector-Health-Check",
+    "url": "https://github.com/Blueeloop/Nigerian-Banking-Sector-Health-Check",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "04",
+    "repo": "Mapping-Health-Facility-Access",
+    "url": "https://github.com/Blueeloop/Mapping-Health-Facility-Access",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "05",
+    "repo": "Immunization-Coverage-Nigeria-vs-Africa",
+    "url": "https://github.com/Blueeloop/Immunization-Coverage-Nigeria-vs-Africa",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "06",
+    "repo": "Tech-Worker-Salary-Benchmark",
+    "url": "https://github.com/Blueeloop/Tech-Worker-Salary-Benchmark",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "07",
+    "repo": "Data-Quality-Auditor",
+    "url": "https://github.com/Blueeloop/Data-Quality-Auditor",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "08",
+    "repo": "E-Commerce-SQL-Analytics",
+    "url": "https://github.com/Blueeloop/E-Commerce-SQL-Analytics",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "09",
+    "repo": "Checkout-Conversion-Guardrail-Study",
+    "url": "https://github.com/Blueeloop/Checkout-Conversion-Guardrail-Study",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "10",
+    "repo": "Bank-Customer-Churn-Prediction",
+    "url": "https://github.com/Blueeloop/Bank-Customer-Churn-Prediction",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "11",
+    "repo": "Loan-Default-Risk-Model",
+    "url": "https://github.com/Blueeloop/Loan-Default-Risk-Model",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "12",
+    "repo": "Fraud-Detection-Under-Class-Imbalance",
+    "url": "https://github.com/Blueeloop/Fraud-Detection-Under-Class-Imbalance",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "13",
+    "repo": "Nigeria-Power-Reliability-Story",
+    "url": "https://github.com/Blueeloop/Nigeria-Power-Reliability-Story",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "14",
+    "repo": "Nigeria-Health-Budget-Dashboard",
+    "url": "https://github.com/Blueeloop/Nigeria-Health-Budget-Dashboard",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "15",
+    "repo": "Retail-Demand-Forecasting",
+    "url": "https://github.com/Blueeloop/Retail-Demand-Forecasting",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "16",
+    "repo": "Naira-FX-Rate-Forecasting",
+    "url": "https://github.com/Blueeloop/Naira-FX-Rate-Forecasting",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "17",
+    "repo": "Inflation-Nowcasting",
+    "url": "https://github.com/Blueeloop/Inflation-Nowcasting",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "18",
+    "repo": "Disease-Outbreak-Forecasting",
+    "url": "https://github.com/Blueeloop/Disease-Outbreak-Forecasting",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "19",
+    "repo": "SME-Customer-Segmentation",
+    "url": "https://github.com/Blueeloop/SME-Customer-Segmentation",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "20",
+    "repo": "Explainable-Churn-Fairness",
+    "url": "https://github.com/Blueeloop/Explainable-Churn-Fairness",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "21",
+    "repo": "Credit-Scorecard-Monitoring",
+    "url": "https://github.com/Blueeloop/Credit-Scorecard-Monitoring",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "22",
+    "repo": "Nigeria-News-Sentiment-Topics",
+    "url": "https://github.com/Blueeloop/Nigeria-News-Sentiment-Topics",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "23",
+    "repo": "Recommendation-Engine",
+    "url": "https://github.com/Blueeloop/Recommendation-Engine",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "24",
+    "repo": "Hierarchical-Demand-Forecasting",
+    "url": "https://github.com/Blueeloop/Hierarchical-Demand-Forecasting",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "25",
+    "repo": "Streaming-Transaction-Anomaly-Detection",
+    "url": "https://github.com/Blueeloop/Streaming-Transaction-Anomaly-Detection",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "26",
+    "repo": "Credit-Risk-Scoring-Service",
+    "url": "https://github.com/Blueeloop/Credit-Risk-Scoring-Service",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "27",
+    "repo": "Transfer-Learning-Malaria-Detection",
+    "url": "https://github.com/Blueeloop/Transfer-Learning-Malaria-Detection",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "28",
+    "repo": "Rent-Transport-Geospatial-Analysis",
+    "url": "https://github.com/Blueeloop/Rent-Transport-Geospatial-Analysis",
+    "status": 200,
+    "ok": true
+  },
+  {
+    "day": "29",
+    "repo": "Nigeria-Economic-Social-Pulse",
+    "url": "https://github.com/Blueeloop/Nigeria-Economic-Social-Pulse",
+    "status": 200,
+    "ok": true
+  }
+]
